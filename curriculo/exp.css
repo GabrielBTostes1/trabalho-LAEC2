@@ -1,0 +1,13 @@
+main{
+    margin-left: 34%;
+}
+
+header{
+     display: flex;
+    justify-content: center;
+    background-color: rgb(109, 109, 109);
+}
+
+html{
+    background-color: rgb(190, 190, 190);
+}

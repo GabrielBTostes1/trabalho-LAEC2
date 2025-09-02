@@ -1,0 +1,28 @@
+    body {
+        font-family: Arial;
+        background-color: #fafafa;
+        padding: 100px;
+      }
+      form {
+        background: #fff;
+        padding: 20px;
+        border: 1px solid #ccc;
+        width: 300px;
+      }
+      input, textarea {
+        width: 100%;
+        margin-bottom: 10px;
+      }
+      input[type=submit] {
+        background: lightblue;
+        border: none;
+        padding: 5px;
+      }
+
+      html{
+        display: flex;
+        justify-content: center;
+      }
+
+
+     

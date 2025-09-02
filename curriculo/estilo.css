@@ -1,0 +1,51 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2%;
+    color: aliceblue;
+}
+
+.foto{
+    padding: 20px;
+    text-align: center;
+}
+
+#nome{
+    text-align: center;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 3%;
+    gap: 2%;
+}
+
+.card{
+    background-color: #6d6d6d;
+    border: 1px solid black;
+    padding: 1%;
+}
+
+main{
+    background-color: #585858;
+}
+
+header{
+    background-color: #414141;
+}
+
+footer{
+    color: aliceblue;
+    text-align: center;
+    background-color: #414141;
+}
+
+a{
+    color: aliceblue;
+}
+
+body{
+    background-color: #414141;
+}
